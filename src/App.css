@@ -313,22 +313,6 @@ body {
   margin-bottom: 1.25rem;
 }
 
-.social-links {
-  display: flex;
-  gap: 1rem;
-}
-
-.social-links a {
-  color: var(--footer-text);
-  font-size: 1.1rem;
-  transition: color 0.2s;
-  text-decoration: none;
-}
-
-.social-links a:hover {
-  color: var(--accent);
-}
-
 .footer-heading {
   font-size: 0.7rem;
   font-weight: 700;
