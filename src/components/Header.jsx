@@ -7,7 +7,8 @@ function Header({ cartCount }) {
     <Navbar expand="lg" sticky="top" className="site-header shadow-sm">
       <Container>
         <Navbar.Brand href="#home" className="brand-logo">
-          <span className="brand-icon">✦</span> ShopFashion
+          <img src="https://thumbs.dreamstime.com/b/lets-shopping-logo-design-template-shop-icon-135610500.jpg" alt="ShopFashion Logo" className="brand-logo-img" />
+          <span className="brand-name">ShopFashion</span>
         </Navbar.Brand>
         <Navbar.Toggle aria-controls="main-nav" />
         <Navbar.Collapse id="main-nav">

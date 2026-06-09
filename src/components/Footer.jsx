@@ -1,5 +1,6 @@
 import "react";
 import { Container, Row, Col } from "react-bootstrap";
+import { BsInstagram, BsFacebook, BsTwitterX } from "react-icons/bs";
 
 function Footer() {
   return (
@@ -7,8 +8,16 @@ function Footer() {
       <Container>
         <Row className="gy-4 align-items-start">
           <Col md={4}>
-            <div className="footer-brand">✦ ShopFashion</div>
-            <p className="footer-tagline">Trang web chỉ dùng để test Lab, ko có tác dụng mua bán thật sự</p>
+            <div className="footer-brand">
+              <img src="https://thumbs.dreamstime.com/b/lets-shopping-logo-design-template-shop-icon-135610500.jpg" alt="ShopFashion Logo" className="footer-logo-img" />
+              <span className="footer-brand-name">ShopFashion</span>
+            </div>
+            <p className="footer-tagline">Style is a way to say who you are without having to speak.</p>
+            <div className="social-links">
+              <a href="#instagram"><BsInstagram /></a>
+              <a href="#facebook"><BsFacebook /></a>
+              <a href="#twitter"><BsTwitterX /></a>
+            </div>
           </Col>
           <Col md={4} className="footer-links-col">
             <h6 className="footer-heading">Quick Links</h6>
@@ -25,7 +34,7 @@ function Footer() {
             <ul className="footer-info">
               <li><span>Name:</span> Ngô Bách Thắng</li>
               <li><span>Student ID:</span> HE201024</li>
-              <li><span>Class:</span> FER202_SE2004</li>
+              <li><span>Class:</span> SE2004</li>
               <li><span>Email:</span> trangthangtuong@gmail.com</li>
             </ul>
           </Col>
