@@ -1,0 +1,68 @@
+const products = [
+  {
+    id: 1,
+    name: "Classic White Shirt",
+    price: 39.99,
+    status: "In Stock",
+    category: "Men",
+    image: "https://eltarzy.com/cdn/shop/files/IMG-20240827-WA0088.jpg?v=1724842716",
+  },
+  {
+    id: 2,
+    name: "Floral Summer Dress",
+    price: 59.99,
+    status: "In Stock",
+    category: "Women",
+    image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS7FCfBWGVmTx7U9OtjIQIsunW1qhaLcK8Sug&s",
+  },
+  {
+    id: 3,
+    name: "Slim Fit Chinos",
+    price: 49.99,
+    status: "In Stock",
+    category: "Men",
+    image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTAuv8FzqeqJnaAZ6XHXV0NQfgAHFKpfxA-IQ&s",
+  },
+  {
+    id: 4,
+    name: "Elegant Blazer",
+    price: 89.99,
+    status: "Low Stock",
+    category: "Women",
+    image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLae3sRMPjUczMIcpE-9G0xKkAwutNB61bvQ&s",
+  },
+  {
+    id: 5,
+    name: "Denim Jacket",
+    price: 74.99,
+    status: "In Stock",
+    category: "Men",
+    image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRHqdhdQaiBD5CNw9oqsSgIpDnrDdybdE1Iaw&s",
+  },
+  {
+    id: 6,
+    name: "Silk Evening Gown",
+    price: 129.99,
+    status: "In Stock",
+    category: "Women",
+    image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRyF4JF0QqCAHhtMgNgsWJfmVxw32oIwDEMHw&s",
+  },
+  {
+    id: 7,
+    name: "Casual Polo Shirt",
+    price: 34.99,
+    status: "In Stock",
+    category: "Men",
+    image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTuZKG1dYcZV4ZmrfxQXUTQEQeMmp5bHa2-Nw&s",
+  },
+  {
+    id: 8,
+    name: "Boho Maxi Skirt",
+    price: 44.99,
+    status: "Out of Stock",
+    category: "Women",
+    image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTZO9D5_ssHixaRxwt4V_ujFDxZqtyUrMczpw&s",
+  },
+];
+
+export default products;
